@@ -4,6 +4,6 @@ Audio sources
 * youtube **<currently used**
 
 Artists information
-* Last.fm **<currently used**
-* Mysicbranz
+* last.fm **<currently used**
+* musicbrainz
 
