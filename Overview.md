@@ -1,0 +1,1 @@
+Music set not only a tone of the things you do, but it can fundamentally change quality of your results. I strongly believe, that music is the key for you internal state and you can alter you internal state just with correct tuning of your playlist. 
