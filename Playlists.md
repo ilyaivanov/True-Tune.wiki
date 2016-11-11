@@ -1,4 +1,15 @@
-Need to figure out how to save and show tracks in playlists. Options:
+## General
+I would like to organize my music. So it would be nice to have an ability to create playlists and add artists, albums or tracks to them. Cool thing would be to have an ability to create custom, personalized playtracks. 
+
+## Acceptance criteria
+
+* Should be able to create custom playlists and add artsits, albums, tracks there. 
+* Should be able to play them from playlists.
+
+
+## Problems
+
+Need to figure out how to save and show tracks, albums and artists in playlists near to each other. Options:
 
 * Create an empty album (placeholder) and add tracks there
 * Different type of playlists
